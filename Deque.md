@@ -1,9 +1,20 @@
-## values
+## Values
 
 [DEQUE_MAX_SIZE](DEQUE_MAX_SIZE)
 
-## types
+## Types
 
 - [hDeque](hDeque)
 
-## methods
+## Procedures
+
+### memory
+- [DequeNew](DequeNew)
+- [DequeFree](DequeFree)
+### methods
+- [DequePush](DequePush)
+- [DequePeak](DequePeak)
+- [DequePop](DequePop)
+- [DequePushLeft](DequePushLeft)
+- [DequePeakLeft](DequePeakLeft)
+- [DequePopLeft](DequePopLeft)
