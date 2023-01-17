@@ -1,5 +1,3 @@
-# pDeque
-
 ## description
 
 A pointer to a deque, to be used as an opaque context.
