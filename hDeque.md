@@ -1,7 +1,5 @@
 An opaque handle to a Deque object returned by [DequeNew](DequeNew).
 
-A deque (or double ended queue) is a data structure with both LIFO and FIFO attributes.
-
 ## Remarks
 
 Must use [DequeFree](DequeFree) to free memory.
