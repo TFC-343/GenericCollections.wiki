@@ -5,7 +5,7 @@ An opaque handle to a Deque object returned by [DequeNew](DequeNew).
 Must use [DequeFree](DequeFree) to free memory.
 
 ## See also
-
+- [Deque](Deque)
 - [DequeNew](DequeNew)
 - [DequeFree](DequeFree)
 
