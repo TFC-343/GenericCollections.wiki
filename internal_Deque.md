@@ -30,8 +30,8 @@ This type is only intended to be used as completely opaque handle created using 
 
 ## See also
 
-[DequeNew](DequeNew)
-[DequeFree](DequeFree)
+- [DequeNew](DequeNew)
+- [DequeFree](DequeFree)
 
 ### Methods
 
