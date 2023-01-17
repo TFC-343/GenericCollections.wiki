@@ -13,6 +13,6 @@ void DequeFree(
 The handle to the Deque.
 
 ## See also
-
+- [Deque](Deque)
 - [hDeque](hDeque)
 - [DequeNew](DequeNew)
