@@ -4,6 +4,8 @@
 
 ### interface
 
+[pDeque](pDeque)
+
 ### internal
 
 ## methods
