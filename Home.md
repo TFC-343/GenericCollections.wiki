@@ -1,3 +1,3 @@
 ## Docs
 
-[link to the docs](Docs)
+[Link to the docs](Docs)
