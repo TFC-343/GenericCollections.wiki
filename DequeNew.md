@@ -1,4 +1,4 @@
-Creates a new empty Deque and returns a handle to it.
+Creates a new empty [Deque](Deque) and returns a handle to it.
 
 ## Syntax
 
