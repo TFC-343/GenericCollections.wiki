@@ -2,7 +2,7 @@
 
 ### interface
 
-- [pDeque](pDeque)
+- [internal_Deque](internal_Deque)
 
 ### internal
 
