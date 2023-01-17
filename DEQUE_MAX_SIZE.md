@@ -1,0 +1,1 @@
+The amount of space reserved for each partition to store data.
