@@ -1,5 +1,3 @@
-# API Docs
-
 ## types
 
 ### interface
