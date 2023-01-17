@@ -9,6 +9,7 @@ void DequeFree(
 ## Parameters
  `[in] deck`
 `Type: hDeque`
+
 The handle to the Deque.
 
 ## See also
