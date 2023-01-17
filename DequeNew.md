@@ -27,5 +27,5 @@ Allocates memory, must use [DequeFree](DequeFree) to free memory.
 
 ## See also
 
-- [DequeFree](DequeFree)
 - [hDeque](hDeque)
+- [DequeFree](DequeFree)
