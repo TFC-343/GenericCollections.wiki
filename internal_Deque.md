@@ -3,8 +3,8 @@
 ```c
 
 typedef struct internal_Deque{
-    internal_Partition* start;
-    internal_Partition* end;
+    internal_Partition *start;
+    internal_Partition *end;
 
 } internal_Deque, *pDeque;
 
@@ -14,13 +14,13 @@ typedef struct internal_Deque{
 
 `start`
 
-Type: internal_Partition*
+Type: internal_Partition *
 
 A pointer to the left-most partition 
 
 `end`
 
-Type: internal_Partition*
+Type: internal_Partition *
 
 A pointer to the right-most partition 
 
