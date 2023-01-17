@@ -10,7 +10,7 @@ void DequeFree(
  `[in] deck`
 `Type: hDeque`
 
-The handle to the Deque.
+The handle to the [Deque](Deque).
 
 ## See also
 - [Deque](Deque)
