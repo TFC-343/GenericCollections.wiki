@@ -17,9 +17,15 @@ The type which the Deque is to store.
 
 ## Return value
 
-`Type: [hDeque](hDeque)`
-The handle to the new Deque.
+`Type: hDeque`
+
+The handle to the new Deque: [hDeque](hDeque).
 
 ## Remarks
 
 Allocates memory, must use [DequeFree](DequeFree) to free memory.
+
+## See also
+
+- [DequeFree](DequeFree)
+- [hDeque](hDeque)
