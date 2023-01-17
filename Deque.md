@@ -7,6 +7,3 @@
 - [hDeque](hDeque)
 
 ## methods
-
-
-### internal
