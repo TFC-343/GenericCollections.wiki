@@ -4,7 +4,7 @@ Pushes data to the top of a [Deque](Deque).
 
 ```c
 void DequePush(
-   [in]      TYPE   type;
+   [in]      TYPE   T;
    [in, out] hDeque deck;
    [in]      ...    new_data;
 );
@@ -12,7 +12,7 @@ void DequePush(
 
 ## Peramters
 
-`[in] type`
+`[in] T`
 `Type: TYPE`
 
 The type of data being pushed into the Deque.
