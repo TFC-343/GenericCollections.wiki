@@ -1,7 +1,7 @@
 Frees memory allocated using [DequeNew](DequeNew).
 
 ## Syntax
-```
+```c
 void DequeFree(
     [in] hDeque deck;
 );
