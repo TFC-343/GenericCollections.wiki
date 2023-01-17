@@ -26,7 +26,7 @@ A pointer to the right-most partition
 
 ## Remarks
 
-This type is only intended to be used as completely opaque handle created using [DequeNew](DequeNew)
+This type is only intended to be used as completely opaque handle created using [DequeNew](DequeNew) and used by methods.
 
 ## See also
 
