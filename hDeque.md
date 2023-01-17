@@ -1,4 +1,4 @@
-An opaque handle to a Deque object returned by [DequeNew](DequeNew).
+An opaque handle to a [Deque](Deque) object returned by [DequeNew](DequeNew).
 
 ## Remarks
 
