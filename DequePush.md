@@ -10,7 +10,7 @@ void DequePush(
 );
 ```
 
-## Peramters
+## Parameters
 
 `[in] T`
 `Type: TYPE`
