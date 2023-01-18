@@ -22,3 +22,8 @@ The type of the data stored in the Deque.
 The handle to the Deque.
 
 ## See also
+
+- [Deque](Deque)
+- [DequePeakLeft](DequePeakLeft)
+- [DequePopLeft](DequePopLeft)
+- [DequePush](DequePush)
