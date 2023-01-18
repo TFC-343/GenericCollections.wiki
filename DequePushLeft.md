@@ -6,6 +6,7 @@ Pushes data to the bottom of the [Deque](Deque).
 void DequePushLeft(
    [in]      TYPE   T;
    [in, out] hDeque deck;
+   [in]      ...    new_data;
 );
 ```
 
@@ -14,12 +15,17 @@ void DequePushLeft(
 `[in] T`
 `Type: TYPE`
 
-The type of the data stored in the Deque.
+The type of data being pushed into the Deque.
 
 `[in, out] deck`
 `Type: hDeque`
 
 The handle to the Deque.
+
+`[in] new_data`
+
+The data being pushed to the Deque.
+
 
 ## See also
 
