@@ -20,7 +20,7 @@ The type of data being pushed into the Deque.
 `[in, out] deck`
 `Type: hDeque`
 
-The handle to the Deque being changed.
+The handle to the Deque.
 
 `[in] new_data`
 
