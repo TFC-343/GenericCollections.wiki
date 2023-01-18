@@ -9,7 +9,7 @@ T DequePeak(
 );
 ```
 
-## Perammaters
+## Parameters
 
 `[in] T`
 `Type: TYPE`
